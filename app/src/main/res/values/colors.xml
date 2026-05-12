@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1A237E</color> <color name="colorPrimaryDark">#121858</color> <color name="colorAccent">#00E5FF</color> <color name="night_base_charcoal">#121212</color> <color name="night_surface_midnight">#1A1A1A</color> <color name="night_card_header">#101428</color> <color name="night_search_bar_hint">#80FFFFFF</color> <color name="night_search_bar_text">#FFFFFF</color> <color name="night_active_button_blue">#2962FF</color> <color name="night_active_button_text">#FFFFFF</color> <color name="night_sos_button_coral">#EF5350</color> <color name="night_neon_route_cyan">#00E5FF</color> <color name="night_safe_marker_amber">#FFD600</color> <color name="night_police_marker_cyan_deep">#00BCD4</color> <color name="night_fuel_marker_orange">#FB8C00</color> <color name="night_pharmacy_marker_emerald_green">#00C853</color> <color name="text_white">#FFFFFF</color>
+    <color name="text_gray_light">#E0E0E0</color>
+    <color name="icon_white">#FFFFFF</color>
+
+</resources>
